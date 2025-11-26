@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introducción al Tatuaje - Peligro Store</title>
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f5f5f5;
+}
+
+/* Banner del curso */
+.course-banner {
+  width:100%;
+  height:300px;
+  background: url('intro-banner.jpg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-align:center;
+  position:relative;
+}
+
+.course-banner::before {
+  content:"";
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.4);
+}
+
+.course-banner h1 {
+  position:relative;
+  font-size:48px;
+  z-index:1;
+}
+
+/* Contenido principal */
+.course-content {
+  max-width:1000px;
+  margin:50px auto;
+  padding:0 20px;
+}
+
+.course-content h2 {
+  font-size:32px;
+  margin-bottom:20px;
+  color:#222;
+  text-align:center;
+  font-family: 'UnifrakturCook', cursive;
+}
+
+.course-content ul {
+  list-style: disc inside;
+  font-size:18px;
+  color:#333;
+  line-height:1.6;
+}
+
+.certification {
+  background:#fff;
+  color:#222;
+  padding:30px 20px;
+  border-radius:12px;
+  margin-top:40px;
+  text-align:center;
+  max-width:700px;
+  margin-left:auto;
+  margin-right:auto;
+  box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.certification .cert-icon {
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.certification h3 {
+  font-size:24px;
+  margin-bottom:15px;
+  font-family: 'UnifrakturCook', cursive;
+}
+
+.certification p {
+  font-size:16px;
+  line-height:1.6;
+}
+</style>
+
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Banner -->
+<section class="course-banner">
+  <h1>Introducción al Tatuaje</h1>
+</section>
+
+<!-- Contenido -->
+<section class="course-content">
+  <h2>Qué aprenderás en este curso</h2>
+  <ul>
+    <li>Tipos de máquinas, agujas y tintas.</li>
+    <li>Medidas sanitarias y normas de higiene profesional.</li>
+    <li>Cómo preparar la piel y el área de trabajo.</li>
+    <li>Técnicas básicas de trazos, líneas y plantillas.</li>
+    <li>Montaje correcto de equipos de tatuaje.</li>
+    <li>Práctica en piel sintética supervisada.</li>
+  </ul>
+
+<div class="certification">
+  <div class="cert-icon">📜</div>
+  <h3>Certificación</h3>
+  <p>Al finalizar recibirás un <strong>diploma interno de Peligro Store</strong> que acredita tus conocimientos básicos en tatuaje.</p>
+  <p>Nota: Este curso es base, no certifica como tatuador oficial, pero es el primer paso profesional.</p>
+</div>
+
+
+<section class="why-airbrush">
+  <div class="why-container">
+    <h2>¿Por qué estudiar con nosotros?</h2>
+    <div class="why-grid">
+
+      <div class="why-card">
+        <div class="icon">🎨</div>
+        <p>Aprenderás desde cero con instructores profesionales.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">🏆</div>
+        <p>Primer módulo oficial para iniciar la formación como tatuador.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">💼</div>
+        <p>Bolsa laboral garantizada al avanzar a módulos superiores.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">⚡</div>
+        <p>Aprendizaje práctico desde el primer día.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.why-airbrush {
+  background:#f5f5f5;
+  padding:60px 20px;
+  text-align:center;
+}
+.why-container { max-width:1200px; margin:0 auto; }
+.why-container h2 {
+  font-size:36px;
+  margin-bottom:50px;
+  color:#222;
+  font-family:'UnifrakturCook', cursive;
+}
+.why-grid {
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:25px;
+}
+.why-card {
+  background:#fff;
+  padding:30px 20px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.icon { font-size:36px; margin-bottom:15px; }
+</style>
+
+<section class="curriculum-view">
+  <div class="curriculum-container">
+    <h2>Malla Curricular</h2>
+    <button class="accordion-btn">Ver malla</button>
+    <div class="accordion-content">
+      <ul>
+        <li>Módulo 1: Equipo y seguridad</li>
+        <li>Módulo 2: Técnicas de líneas y pulso</li>
+        <li>Módulo 3: Montaje de máquina</li>
+        <li>Módulo 4: Uso de plantillas</li>
+        <li>Módulo 5: Practica supervisada</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+const btn = document.querySelector('.accordion-btn');
+const content = document.querySelector('.accordion-content');
+
+btn.addEventListener('click', () => {
+  if(content.style.maxHeight){
+    content.style.maxHeight = null;
+  } else {
+    content.style.maxHeight = content.scrollHeight + "px";
+  }
+});
+</script>
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h3>Academia de Tatuajes</h3>
+      <p>Formando artistas del tatuaje con cursos profesionales y certificación.</p>
+    </div>
+
+    <div class="footer-column">
+      <h4>Cursos</h4>
+      <ul>
+        <li><a href="#">Tatuaje Básico</a></li>
+        <li><a href="#">Tatuaje Intermedio</a></li>
+        <li><a href="#">Tatuaje Avanzado</a></li>
+        <li><a href="#">Microblading</a></li>
+        <li><a href="#">Body Art</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Enlaces</h4>
+      <ul>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="#">Profesores</a></li>
+        <li><a href="#">Inscripciones</a></li>
+        <li><a href="#">Preguntas Frecuentes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Contáctanos</h4>
+      <ul>
+        <li>📍 Lima – Perú</li>
+        <li>📞 +51 999 999 999</li>
+        <li>✉️ contacto@tattoacademy.com</li>
+      </ul>
+
+      <div class="social-icons">
+        <a href="#"><img src="fb.png"></a>
+        <a href="#"><img src="ig.png"></a>
+        <a href="#"><img src="tiktok.png"></a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="footer-copy">© 2025 Academia de Tatuajes. Todos los derechos reservados.</p>
+</footer>
+<style>.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 0;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+}
+
+.footer h3, .footer h4 {
+  color: #f4b400;
+  margin-bottom: 15px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.social-icons img {
+  width: 30px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 30px;
+  color: #bbb;
+  font-size: 14px;
+}
+</style>
+</body>
+</html>

@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peligro Store - Cursos</title>
+<style>
+body { margin:0; font-family: Arial, sans-serif; background:#f5f5f5; }
+
+/* BANNER GRANDE COMPLETO */
+.hero-banner {
+  width:100%;
+  height:100vh; /* altura completa de la ventana */
+  background: url('122.png') center/cover no-repeat; /* tu imagen de banner */
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-align:center;
+  position:relative;
+}
+
+.hero-banner::before {
+  content:"";
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.4); /* oscurece imagen para resaltar texto */
+}
+
+.hero-banner h1 {
+  position:relative;
+  font-size:64px;
+  z-index:1;
+  margin:0;
+}
+
+.hero-banner p {
+  position:relative;
+  font-size:24px;
+  z-index:1;
+  margin-top:15px;
+}
+
+/* SECCION CURSOS */
+.courses-section {
+  max-width:1200px;
+  margin:50px auto;
+  padding:0 20px;
+  text-align:center;
+}
+
+.courses-section h2 {
+  font-size:36px;
+  margin-bottom:50px;
+  color:#222;
+}
+
+.courses-grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:25px;
+}
+
+.course-card {
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  text-align:left;
+}
+
+.course-card:hover { transform: translateY(-5px); }
+
+.course-card img {
+  width:100%;
+  height:150px;
+  object-fit:cover;
+}
+
+.course-info {
+  padding:15px;
+}
+
+.course-info h3 {
+  margin:10px 0;
+  font-size:18px;
+  color:#222;
+}
+
+.subcourses {
+  margin-top:10px;
+}
+
+.subcourse {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:14px;
+  color:#555;
+  padding:3px 0;
+}
+
+.subcourse a {
+  text-decoration:none;
+  color:#ff0000;
+  font-weight:bold;
+  font-size:16px;
+}
+
+@media(max-width:768px) {
+  .course-card { width:100%; }
+  .hero-banner h1 { font-size:40px; }
+  .hero-banner p { font-size:18px; }
+}
+</style>
+</head>
+<body>
+
+<!-- BANNER GRANDE COMPLETO -->
+<section class="hero-banner">
+  <div>
+    <h1>Peligro Store</h1>
+    <p>Tu instituto de tatuajes profesional</p>
+  </div>
+</section>
+<!-- CURSOS -->
+<section class="courses-section">
+  <h2>Conoce nuestros cursos</h2>
+  <div class="courses-grid">
+
+
+    <!-- TATUAJE BÁSICO -->
+    <div class="course-card">
+      <img src="tatuaje-basico.jpg" alt="Tatuaje Básico">
+      <div class="course-info">
+        <h3>Tatuaje Básico</h3>
+        <div class="subcourses">
+          <div class="subcourse">Introducción al tatuaje <a href="airbrush.html"> &gt;</a></div>
+          <div class="subcourse">Linework y trazos base <a href="#"> &gt;</a></div>
+          <div class="subcourse">Higiene & Normas sanitarias <a href="#"> &gt;</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TATUAJE INTERMEDIO -->
+    <div class="course-card">
+      <img src="tatuaje-intermedio.jpg" alt="Tatuaje Intermedio">
+      <div class="course-info">
+        <h3>Tatuaje Intermedio</h3>
+        <div class="subcourses">
+          <div class="subcourse">Sombreado y degradados <a href="#"> &gt;</a></div>
+          <div class="subcourse">Tatuaje tradicional <a href="#"> &gt;</a></div>
+          <div class="subcourse">Cover Up <a href="#"> &gt;</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TATUAJE AVANZADO -->
+    <div class="course-card">
+      <img src="tatuaje-avanzado.jpg" alt="Tatuaje Avanzado">
+      <div class="course-info">
+        <h3>Tatuaje Avanzado</h3>
+        <div class="subcourses">
+          <div class="subcourse">Tatuaje realista <a href="#"> &gt;</a></div>
+          <div class="subcourse">Color y técnicas profesionales <a href="#"> &gt;</a></div>
+          <div class="subcourse">Proyectos finales supervisados <a href="#"> &gt;</a></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="why-section">
+  <div class="why-container">
+    <h2>POR QUÉ ESTUDIAR EN PELIGRO STORE</h2>
+    <div class="why-grid">
+      <!-- Cuadro 1 -->
+      <div class="why-card">
+        <div class="icon">🏆</div>
+        <p>Top 1 en Rankings de Tatuaje Profesional</p>
+      </div>
+
+      <!-- Cuadro 2 -->
+      <div class="why-card">
+        <div class="icon">🎓</div>
+        <p>Metodología práctica desde el primer día</p>
+      </div>
+
+      <!-- Cuadro 3 -->
+      <div class="why-card">
+        <div class="icon">🤝</div>
+        <p>Convenios con artistas y estudios reconocidos</p>
+      </div>
+
+      <!-- Cuadro 4 -->
+      <div class="why-card">
+        <div class="icon">💡</div>
+        <p>Formación en técnicas avanzadas y tendencias</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.why-section {
+  background:#f5f5f5;
+  padding:60px 20px;
+  text-align:center;
+}
+
+.why-container {
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.why-container h2 {
+  font-size:36px;
+  margin-bottom:50px;
+  color:#222;
+}
+
+.why-grid {
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:25px;
+}
+
+.why-card {
+  background:#fff;
+  padding:30px 20px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+}
+
+.why-card .icon {
+  font-size:36px;
+  margin-bottom:15px;
+}
+
+.why-card p {
+  font-size:16px;
+  color:#333;
+  margin:0;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+<section class="location-section">
+  <div class="location-container">
+    <div class="location-card">
+      <!-- Imagen de la sede -->
+      <img src="sede.jpg" alt="Sede Peligro Store" class="location-img">
+
+      <!-- Información de la sede -->
+      <div class="location-info">
+        <h2>VISITA NUESTRA SEDE EN LIMA</h2>
+        <p>🖋️ Tatuajes & Piercing | Desde 1991</p>
+        <p>Miraflores – Lima, Perú</p>
+        <p>Bajada Balta 127 y 135</p>
+        <p>⏰ Lun–Sáb: 10am–9pm | Dom: 12–9pm</p>
+
+        <!-- Botón Google Maps con flecha -->
+        <a href="https://www.google.com/maps/search/?api=1&query=Bajada+Balta+127+Miraflores+Lima+Peru" target="_blank" class="map-btn">
+          📍 Google Maps <span class="arrow">→ Haz click</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.location-section {
+  background:#000;
+  padding:60px 20px;
+  color:#fff;
+}
+
+.location-container {
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.location-card {
+  display:flex;
+  align-items:center;
+  gap:30px;
+  flex-wrap:wrap;
+  background:#111;
+  border-radius:12px;
+  padding:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+}
+
+.location-img {
+  width:400px;
+  max-width:100%;
+  border-radius:12px;
+  object-fit:cover;
+}
+
+.location-info h2 {
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.location-info p {
+  margin:5px 0;
+  font-size:16px;
+}
+
+.map-btn {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-top:15px;
+  padding:10px 20px;
+  background:#ff0000;
+  color:#fff;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+  transition: background 0.3s;
+}
+
+.map-btn:hover {
+  background:#cc0000;
+}
+
+.map-btn .arrow {
+  font-size:16px;
+  font-weight:normal;
+}
+
+@media(max-width:768px){
+  .location-card { flex-direction:column; text-align:center; }
+  .location-img { width:100%; }
+}
+</style>
+<section class="instructors-section">
+  <div class="instructors-container">
+    <h2>Conoce a nuestros docentes</h2>
+    <div class="instructors-grid">
+      <!-- Docente 1 -->
+      <div class="instructor-card">
+        <img src="docente1.jpg" alt="Nombre Docente">
+        <h3>Juan Pérez</h3>
+        <p>Especialista en Airbrush y técnicas avanzadas de tatuaje.</p>
+        <span class="badge"></span>
+      </div>
+
+      <!-- Docente 2 -->
+      <div class="instructor-card">
+        <img src="docente2.jpg" alt="Nombre Docente">
+        <h3>María López</h3>
+        <p>Artista profesional de tatuaje con enfoque creativo.</p>
+        <span class="badge"></span>
+      </div>
+
+      <!-- Agregar más docentes -->
+    </div>
+  </div>
+</section>
+
+<style>
+.instructors-section {
+  background:#f5f5f5;
+  padding:60px 20px;
+  text-align:center;
+}
+
+.instructors-container {
+  max-width:1200px;
+  margin:0 auto;
+}
+
+.instructors-container h2 {
+  font-size:36px;
+  margin-bottom:50px;
+  color:#222;
+  font-family: 'UnifrakturCook', cursive;
+}
+
+.instructors-grid {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:25px;
+}
+
+.instructor-card {
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.instructor-card:hover {
+  transform: translateY(-5px);
+}
+
+.instructor-card img {
+  width:100%;
+  border-radius:12px;
+  object-fit:cover;
+  margin-bottom:15px;
+}
+
+.instructor-card h3 {
+  font-size:22px;
+  margin-bottom:10px;
+}
+
+.instructor-card p {
+  font-size:16px;
+  color:#555;
+  margin-bottom:10px;
+}
+
+.instructor-card .badge {
+  display:inline-block;
+  padding:5px 12px;
+  background:#ff0000;
+  color:#fff;
+  border-radius:8px;
+  font-size:14px;
+}
+
+@media(max-width:992px){
+  .instructors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width:768px){
+  .instructors-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h3>Academia de Tatuajes</h3>
+      <p>Formando artistas del tatuaje con cursos profesionales y certificación.</p>
+    </div>
+
+    <div class="footer-column">
+      <h4>Cursos</h4>
+      <ul>
+        <li><a href="#">Tatuaje Básico</a></li>
+        <li><a href="#">Tatuaje Intermedio</a></li>
+        <li><a href="#">Tatuaje Avanzado</a></li>
+        <li><a href="#">Microblading</a></li>
+        <li><a href="#">Body Art</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Enlaces</h4>
+      <ul>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="#">Profesores</a></li>
+        <li><a href="#">Inscripciones</a></li>
+        <li><a href="#">Preguntas Frecuentes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Contáctanos</h4>
+      <ul>
+        <li>📍 Lima – Perú</li>
+        <li>📞 +51 999 999 999</li>
+        <li>✉️ contacto@tattoacademy.com</li>
+      </ul>
+
+      <div class="social-icons">
+        <a href="#"><img src="fb.png"></a>
+        <a href="#"><img src="ig.png"></a>
+        <a href="#"><img src="tiktok.png"></a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="footer-copy">© 2025 Academia de Tatuajes. Todos los derechos reservados.</p>
+</footer>
+
+
+<style>.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 0;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+}
+
+.footer h3, .footer h4 {
+  color: #f4b400;
+  margin-bottom: 15px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.social-icons img {
+  width: 30px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 30px;
+  color: #bbb;
+  font-size: 14px;
+}
+</style>
+</body>
+</html>
+
